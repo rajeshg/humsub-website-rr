@@ -44,6 +44,7 @@ export default [
       route("events/basant-bahar", "routes/events/basant-bahar.tsx"),
       route("events/exhibition", "routes/events/exhibition.tsx"),
       route("events/tgt-2025-poll-results", "routes/events/tgt-2025-poll-results.tsx"),
+      route("events/tgt-2026-poll-results", "routes/events/tgt-2026-poll-results.tsx"),
       route("events", "routes/events-home.tsx"),
       route("event/diwali-2026", "routes/event-diwali-2026-redirect.tsx"),
       route(
