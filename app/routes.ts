@@ -50,7 +50,11 @@ export default [
       route(
         "event",
         "routes/events-detail.tsx",
-        mdxFilesForEvents.map(({ path: routePath, file }) => route(routePath, file))
+        // sound-of-us is listed as an event (its frontmatter sets url: /sound-of-us) but
+        // keeps its existing top-level page, so don't also register /event/sound-of-us.
+        mdxFilesForEvents
+          .filter(({ path }) => path !== "sound-of-us")
+          .map(({ path: routePath, file }) => route(routePath, file))
       ),
       // this is an alias for the diwali event route at the path /event/diwali-2025
       route("hum-sub-diwali-2025", "routes/hum-sub-diwali-2025.tsx"),

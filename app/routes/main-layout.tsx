@@ -143,7 +143,7 @@ export default function MainLayout() {
                         Learn more about the Diwali Essay Competition.
                       </ListItem>
                       <ListItem title="The Sound of Us" href="/sound-of-us">
-                        Theme music competition — submit by Nov 25, 2026.
+                        Theme music competition — submit by Feb 28, 2027.
                       </ListItem>
                     </ul>
                   </NavigationMenuContent>

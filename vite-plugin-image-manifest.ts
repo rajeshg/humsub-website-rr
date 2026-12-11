@@ -1,4 +1,4 @@
-import { readdirSync, statSync, writeFileSync } from "node:fs"
+import { existsSync, readdirSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 import type { Plugin } from "vite"
 
@@ -15,7 +15,7 @@ function generateImageManifest() {
   try {
     // Scan filler directory
     const fillerDir = join(stageTimerDir, "filler")
-    if (statSync(fillerDir).isDirectory()) {
+    if (existsSync(fillerDir)) {
       const files = readdirSync(fillerDir)
       for (const file of files) {
         if (/\.(webp|jpg|jpeg|png|gif)$/i.test(file)) {
@@ -30,7 +30,7 @@ function generateImageManifest() {
 
     // Scan specialpromo directory
     const promoDir = join(stageTimerDir, "specialpromo")
-    if (statSync(promoDir).isDirectory()) {
+    if (existsSync(promoDir)) {
       const files = readdirSync(promoDir)
       for (const file of files) {
         if (/\.(webp|jpg|jpeg|png|gif)$/i.test(file)) {

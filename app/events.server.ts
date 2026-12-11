@@ -7,6 +7,9 @@ export type Frontmatter = {
   "start-date": string // YYYY-MM-DD HH:mm or YYYY-MM-DD
   "end-date"?: string // YYYY-MM-DD HH:mm or YYYY-MM-DD
   image: string
+  // Optional canonical detail page. When set, event listings link here instead of
+  // /event/<slug> (e.g. for pages that already have their own top-level route).
+  url?: string
 
   // these are not in the frontmatter but are added later while parsing the mdx file
   startDateISO?: string

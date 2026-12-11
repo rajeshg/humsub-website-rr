@@ -29,8 +29,8 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      "~": path.resolve(__dirname, "./app"),
-      "cloudflare:workers": path.resolve(__dirname, "./test/mocks/cloudflare-workers.ts"),
+      "~": path.resolve(import.meta.dirname, "./app"),
+      "cloudflare:workers": path.resolve(import.meta.dirname, "./test/mocks/cloudflare-workers.ts"),
     },
   },
 })

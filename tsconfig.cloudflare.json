@@ -14,7 +14,8 @@
     "app/**/*",
     "app/**/.server/**/*",
     "app/**/.client/**/*",
-    "worker-configuration.d.ts",
+    "cloudflare.config.ts",
+    ".cloudflare/types/**/*",
     "react-router.config.ts"
   ]
 }

@@ -79,6 +79,7 @@ export default function EventsHome({ loaderData }: Route.ComponentProps) {
                 dateRange={event.frontmatter.dateRangeUserFriendly ?? ""}
                 isPast={false}
                 imageUrl={event.frontmatter.image}
+                url={event.frontmatter.url}
               />
             ))}
           </div>
@@ -108,6 +109,7 @@ export default function EventsHome({ loaderData }: Route.ComponentProps) {
                 dateRange={event.frontmatter.dateRangeUserFriendly ?? ""}
                 isPast={true}
                 imageUrl={event.frontmatter.image}
+                url={event.frontmatter.url}
               />
             ))}
           </div>

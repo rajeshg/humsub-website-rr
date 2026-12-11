@@ -10,6 +10,7 @@ export default function EventCard({
   location,
   imageUrl,
   isPast,
+  url,
 }: {
   title: string
   slug: string
@@ -17,6 +18,7 @@ export default function EventCard({
   location: string
   imageUrl: string
   isPast?: boolean
+  url?: string
 }) {
   return (
     <div className="group h-full flex flex-col rounded-xl border border-muted bg-background shadow-md hover:shadow-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1">
@@ -51,7 +53,7 @@ export default function EventCard({
       </div>
       <div className="px-4 pb-4">
         <Button asChild size="sm" className="w-full">
-          <Link to={`/event/${slug}`}>{isPast ? "View Details" : "Learn More"}</Link>
+          <Link to={url ?? `/event/${slug}`}>{isPast ? "View Details" : "Learn More"}</Link>
         </Button>
       </div>
     </div>

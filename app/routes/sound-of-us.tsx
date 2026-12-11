@@ -31,11 +31,11 @@ const keyDates = [
   },
   {
     label: "Submission Deadline",
-    value: "Wednesday, November 25, 2026, 11:59 PM ET",
+    value: "Sunday, February 28, 2027, 11:59 PM ET",
   },
   {
-    label: "Winner Announced",
-    value: "Triangle Got Talent Grand Finale — Saturday, December 5, 2026, Alston Ridge Middle School, Cary, NC",
+    label: "Winner Honored on Stage",
+    value: "Basant Bahar — Sunday, March 7, 2027, Cary Arts Center, Cary, NC",
   },
 ]
 
@@ -89,7 +89,7 @@ export default function SoundOfUs() {
           {/* Flyer Image */}
           <figure className="w-full max-w-4xl mb-8 shadow-2xl rounded-3xl overflow-hidden border bg-muted/5 flex items-center justify-center p-4">
             <img
-              src="/assets/sound-of-us-flyer.jpg"
+              src="/assets/sound-of-us-flyer.webp"
               alt="Hum Sub - The Sound of Us theme music competition flyer"
               className="max-w-full h-auto object-contain mx-auto transition-transform duration-500 hover:scale-[1.02]"
             />
@@ -222,7 +222,7 @@ export default function SoundOfUs() {
               <p className="text-muted-foreground leading-relaxed">
                 Selected creators may be featured through Hum Sub and Lune Spark channels. The winning composition may
                 be refined or recorded with support from the Lune Spark music team before its final presentation — and
-                is planned to be announced at Triangle Got Talent on Saturday, December 5, 2026.
+                the winner is planned to be honored on stage at Basant Bahar on Sunday, March 7, 2027.
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 By submitting, entrants confirm that they created or control the rights to the music and give Hum Sub
@@ -264,8 +264,8 @@ export default function SoundOfUs() {
               Submit Your Music
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-4">
-              Applications open September 21, 2026. The submission deadline is Wednesday, November 25, 2026 at 11:59 PM
-              ET.
+              Applications open September 21, 2026. The submission deadline is Sunday, February 28, 2027 at 11:59 PM ET.
+              The winner will be honored on stage at Basant Bahar on March 7, 2027.
             </p>
             <p className="text-muted-foreground max-w-2xl mx-auto mb-8 flex items-center justify-center gap-2">
               <Users className="h-5 w-5 shrink-0" />
