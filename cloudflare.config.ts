@@ -1,7 +1,6 @@
 import { bindings, defineConfig, exports } from "cf/config"
 
 // Migrated from wrangler.jsonc for @cloudflare/vite-plugin v2 (+ cf CLI deploys).
-// wrangler.jsonc is kept for now as a rollback reference; cf ignores it.
 export default defineConfig({
   worker: {
     name: "humsub-website-rr",
@@ -16,7 +15,6 @@ export default defineConfig({
       ASSETS: bindings.assets(),
       COUNTER_DO: bindings.durableObject({ worker: "humsub-website-rr", exportName: "Counter" }),
       YOUTUBE_API_KEY: bindings.secret(),
-      REFRESH_EVENTS_PASSWORD: bindings.secret(),
     },
     exports: {
       Counter: exports.durableObject({ storage: "sqlite" }),
